@@ -1,5 +1,5 @@
 # v1.0.1
-## XX/XX/2026
+## 12/07/2026
 
 1. [](#improved)
     * Week 8 no longer has the What People Are Really Doing video, as it's no longer available
@@ -7,6 +7,7 @@
     * The Week 5 Guerrilla Usability Testing reading is named as the article is, in the Schedule and the advanced course's Week 5 reading
     * The Read Me pages and README describe the Common Cartridge Converter's Grav Open Course Space destination and link its example conversion
     * The Week 2 and Week 5 banner credits keep the photographer's name without a link, as the photos are no longer on Flickr
+    * The skeleton package gets its plugins and themes from their main branches, as Grav and Trilby Media renamed master to main
 
 # v1.0.0
 ## 12/07/2026
