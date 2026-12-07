@@ -9,8 +9,8 @@ header_image_creditlink: 'https://www.flickr.com/photos/athenacgy/35899263465/'
 header_image_alt_text: 'SFU Djavad Mowafaghian Courtyard'
 ---
 
-## Course Wrap-up
-Guest Speaker  
+## What can we learn from UX practitioners?
+A guest speaker shares how they use UX methods in their day-to-day work.
 
 ===
 

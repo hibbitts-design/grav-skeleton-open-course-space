@@ -8,6 +8,7 @@
     * Week 7's Mobile first reading links to an archived copy, as the original page is gone, and three Week 7 and 8 links use https
     * Week 1's Recommended Reading is Usability 101, as in its Schedule, in place of Week 5's reading
     * Week 10 and 11 readings that are gone link to archived copies, and Week 7's One-minute Summaries link goes to the course's Assignments page
+    * The Schedules use the same Week 9, 12 and 13 titles as their week pages, and two due dates have the right weekday
 
 # v0.9.8
 ## 11/21/2026

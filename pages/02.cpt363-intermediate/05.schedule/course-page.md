@@ -46,7 +46,7 @@ published: true
 [fa="book"][/fa][Mobile first - Insights from going mobile only](https://web.archive.org/web/20170206123208/http://blog.invisionapp.com/mobile-first-mobile-only/)  
 
 ## [fa="calendar-o"][/fa]Week 8 (Jun 27 - Jul 3)
-**How to understand and communicate people's needs and behaviors?**   
+**How to understand and communicate people's needs and behaviours?**   
 [fa="pencil"][/fa][Project User Research Report](https://canvas.sfu.ca/courses/3703/assignments) due Jul 17th  
 [fa="file-o"][/fa][Team Member Evaluation](https://canvas.sfu.ca/courses/3703/files) for  assignment #4 due in class Jul 18th  
 [fa="folder"][/fa][Informed Consent Materials](https://canvas.sfu.ca/courses/3703/files)  
@@ -55,7 +55,7 @@ published: true
 [fa="users"][/fa]In-class office hours (tentative)  
 
 ## [fa="calendar-o"][/fa]Week 9 (Jul 4 - 10)
-**Instructor User Research Plan Meetings**  
+**How to review and refine your user research findings?**  
 TBD  
 
 ## [fa="calendar-o"][/fa]Week 10 (Jul 11 - 17)
@@ -72,10 +72,10 @@ TBD
 [fa="book"][/fa][Accessibility for Visual Design](https://web.archive.org/web/20250714061954/https://uxbooth.com/articles/accessibility-visual-design/)  
 
 ## [fa="calendar-o"][/fa]Week 12 (Jul 25 - 31)
-**Instructor Design Critique Meetings**  
+**How to get useful feedback on your design work?**  
 TBD  
 [fa="book"][/fa][How to Give and Receive Criticism](http://scottberkun.com/essays/35-how-to-give-and-receive-criticism/)
 
 ## [fa="calendar-o"][/fa]Week 13 (Aug 1)
-**Course Wrap-up**  
+**What can we learn from UX practitioners?**  
 Guest Speaker

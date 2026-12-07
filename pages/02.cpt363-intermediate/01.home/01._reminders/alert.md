@@ -10,8 +10,8 @@ visible: false
 **[Module 4 – How to explore and communicate possible design solutions?](/cpt363-intermediate/modules/module-04)**
 
 ### Important Reminders
-* [Journey Map](https://canvas.sfu.ca/courses/3703/assignments) assignment [badge label="Tue Jun 12 11:59pm PT"][/badge]
-* [Course Reflection Log](https://canvas.sfu.ca/courses/3703/assignments) assignment [badge label="Fri Aug 3rd 11:59pm PT"][/badge]
+* [Journey Map](https://canvas.sfu.ca/courses/3703/assignments) assignment [badge label="Sun Jun 12 11:59pm PT"][/badge]
+* [Course Reflection Log](https://canvas.sfu.ca/courses/3703/assignments) assignment [badge label="Wed Aug 3rd 11:59pm PT"][/badge]
 
 ### Required Reading
 * [The Skeptic’s Guide To Low-Fidelity Prototyping](https://www.smashingmagazine.com/2014/10/the-skeptics-guide-to-low-fidelity-prototyping/)
