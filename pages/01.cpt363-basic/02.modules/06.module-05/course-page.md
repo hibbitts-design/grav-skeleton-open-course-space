@@ -3,7 +3,6 @@ title: 'Module 5'
 description: 'How to plan, conduct, and summarize usability tests?'
 header_image: true
 header_image_credit: 'Luca Mascaro, Flickr.com'
-header_image_creditlink: 'https://www.flickr.com/photos/lucamascaro/4642289926/in/album-72157624141181008/'
 header_image_alt_text: 'Usability testing'
 ---
 ## How to plan, conduct, and summarize usability tests?

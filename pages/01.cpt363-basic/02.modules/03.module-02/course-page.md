@@ -3,7 +3,6 @@ title: 'Module 2'
 description: 'What does a holistic user experience design process look like?'
 header_image: true
 header_image_credit: 'CannedTuna, Flickr.com'
-header_image_creditlink: 'https://www.flickr.com/photos/cannedtuna/4853380320/'
 header_image_alt_text: 'Information architecture'
 ---
 ## What does a holistic user experience design process look like?
