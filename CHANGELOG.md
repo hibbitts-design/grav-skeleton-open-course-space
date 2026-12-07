@@ -4,6 +4,7 @@
 1. [](#improved)
     * Week 8 no longer has the What People Are Really Doing video, as it's no longer available
     * Week 3's User Journey Map reading and the Welcome page's Successful Online Learner link use archived copies, as the original pages are gone
+    * The Week 5 Guerrilla Usability Testing reading is named as the article is, in the Schedule and the advanced course's Week 5 reading
 
 # v1.0.0
 ## 12/07/2026
