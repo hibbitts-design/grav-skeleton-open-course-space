@@ -10,7 +10,7 @@ badge_color: green
 *Photo by Belinda Fewings on [Unsplash](https://unsplash.com/photos/6wAGwpsXHE0)*
 
 [hideifembedded]
-To help orientate yourself to the course, explore the [course syllabus](https://canvas-old.sfu.ca/courses/44038/assignments/syllabus). You may also want to view a brief tour of [Blackboard Collaborate Ultra](https://www.youtube.com/watch?v=1W4sGpVmJaY).
+To help orientate yourself to the course, explore the [course syllabus](https://canvas.sfu.ca/courses/3703/assignments/syllabus).
 [/hideifembedded]
 
 [showifembedded]

@@ -10,7 +10,7 @@ header_image_credit: 'Martin Wessely, Unsplash'
 header_image_creditlink: 'https://unsplash.com/'
 ---
 
-The [Journey Map](https://canvas.sfu.ca/courses/55288/assignments) assignment is due **Tue Jun 12 11:59pm PT** – here are a few tips to help.
+The [Journey Map](https://canvas.sfu.ca/courses/3703/assignments) assignment is due **Tue Jun 12 11:59pm PT** – here are a few tips to help.
 
 ===
 
@@ -23,4 +23,4 @@ The [Journey Map](https://canvas.sfu.ca/courses/55288/assignments) assignment is
 
 ### Questions?
 
-Bring them to office hours, or post them in [Class Discussions](https://canvas.sfu.ca/courses/55288/discussion_topics).
+Bring them to office hours, or post them in [Class Discussions](https://canvas.sfu.ca/courses/3703/discussion_topics).

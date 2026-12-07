@@ -11,9 +11,9 @@ CPT363 runs as three sections on this site, each organised its own way. This pag
 
 | Section | Organised by | Taught by |
 |---|---|---|
-| [CPT363-1](/cpt363-basic) | Modules | Some Name |
-| [CPT363-2](/cpt363-intermediate) | Modules | Some Name |
-| [CPT363-3](/cpt363-advanced) | Weekly units | Some Name & Another Name |
+| [CPT363-1](/cpt363-basic) | Modules | Your Name |
+| [CPT363-2](/cpt363-intermediate) | Modules | Your Name |
+| [CPT363-3](/cpt363-advanced) | Weekly units | Your Name & Another Name |
 
 All three cover the same topics and assignments, so you can follow along in any section.
 

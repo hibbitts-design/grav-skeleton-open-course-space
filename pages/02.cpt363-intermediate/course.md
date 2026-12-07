@@ -3,7 +3,7 @@ title: CPT363-2
 published: false
 hide_from_menu: true
 description: 'This is an intermediate example course, organised by modules, using a moderate number of page types and features.'
-instructor: 'Instructor: Some Name'
+instructor: 'Instructor: Your Name'
 course_home: home
 navbar_bg_color: '#6f8f1f'
 page-inject:

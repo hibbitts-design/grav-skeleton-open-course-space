@@ -6,8 +6,8 @@ cache_enable: false
 ---
 
 ## Course Facilitator
-Some Name  
-[safe-email autolink="true"]somename@somewhere.edu[/safe-email]  
+Your Name  
+[safe-email autolink="true"]your.name@example.edu[/safe-email]  
 
 Online office hours:  
 Mondays 12:00-1:30pm  
@@ -18,10 +18,10 @@ Suggestion, concern or complaint?
 
 ## Canvas LMS
 [fa="calendar"][/fa][Calendar](https://canvas.sfu.ca/calendar)  
-[fa="pencil"][/fa][Assignments](https://canvas.sfu.ca/courses/55288/assignments)  
-[fa="check-circle"][/fa][Quizzes](https://canvas.sfu.ca/courses/55288/quizzes)  
-[fa="comments-o"][/fa][Class Discussions](https://canvas.sfu.ca/courses/55288/discussion_topics)  
-[fa="list-ul"][/fa][Syllabus](https://canvas.sfu.ca/courses/55288/syllabus)  
+[fa="pencil"][/fa][Assignments](https://canvas.sfu.ca/courses/3703/assignments)  
+[fa="check-circle"][/fa][Quizzes](https://canvas.sfu.ca/courses/3703/quizzes)  
+[fa="comments-o"][/fa][Class Discussions](https://canvas.sfu.ca/courses/3703/discussion_topics)  
+[fa="list-ul"][/fa][Syllabus](https://canvas.sfu.ca/courses/3703/assignments/syllabus)  
 
 ## Paul's Web Pick of the Week
 [plugin:page-inject](../all-web-picks-of-the-week/latest)

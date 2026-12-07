@@ -10,14 +10,14 @@ published: true
 
 ## [[fa="calendar-o"][/fa]Week 2 (May 16 - 22)](../weekly-units/week-02)
 **What does a holistic user experience design process look like?**  
-[fa="pencil"][/fa][Course Reflection Log](https://canvas.sfu.ca/courses/55288/assignments) due Aug 3rd  
+[fa="pencil"][/fa][Course Reflection Log](https://canvas.sfu.ca/courses/3703/assignments) due Aug 3rd  
 [fa="desktop"][/fa][The Process of UX Design](https://www.google.ca/slides/about/)   
 [fa="book"][/fa][The Evolution of UX Process Methodology](https://uxplanet.org/the-evolution-of-ux-process-methodology-47f52557178b)  
 
 ## [[fa="calendar-o"][/fa]Week 3 (May 23 - 29)](../weekly-units/week-03)
 **How to make more strategic design decisions?**   
-[fa="pencil"][/fa][Journey Map](https://canvas.sfu.ca/courses/38847/assignments/292821) assignment due Jun 12th  
-[fa="folder"][/fa][Informed Consent Materials](https://canvas.sfu.ca/courses/55288/files)  
+[fa="pencil"][/fa][Journey Map](https://canvas.sfu.ca/courses/3703/assignments/292821) assignment due Jun 12th  
+[fa="folder"][/fa][Informed Consent Materials](https://canvas.sfu.ca/courses/3703/files)  
 [fa="desktop"][/fa][Strategic UX Design](https://www.google.ca/slides/about/)   
 [fa="book"][/fa][What is a User Journey Map?](https://www.aytech.ca/blog/user-journey-map/)  
 
@@ -35,23 +35,23 @@ published: true
 
 ## [fa="calendar-o"][/fa]Week 6 (Jun 13 - 19)
 **How to conduct a usability inspection?**   
-[fa="pencil"][/fa][Usability Inspection](https://canvas.sfu.ca/courses/55288/assignments) assignment due Jun 30th  
-[fa="file"][/fa][Usability Inspection Report Template](https://canvas.sfu.ca/courses/55288/files)  
+[fa="pencil"][/fa][Usability Inspection](https://canvas.sfu.ca/courses/3703/assignments) assignment due Jun 30th  
+[fa="file"][/fa][Usability Inspection Report Template](https://canvas.sfu.ca/courses/3703/files)  
 [fa="desktop"][/fa][User Interface Inspections](https://www.google.ca/slides/about/)   
 [fa="book"][/fa][An Overview of Expert Heuristic Evaluations](https://www.uxmatters.com/mt/archives/2014/06/an-overview-of-expert-heuristic-evaluations.php)  
 
 ## [fa="calendar-o"][/fa]Week 7 (Jun 20 - 26)
 **How to design for mobile and multi-device usage?**  
 [fa="desktop"][/fa][Mobile and Multi-device Design](https://www.google.ca/slides/about/)   
-[fa="book"][/fa][Mobile first - Insights from going mobile only](http://blog.invisionapp.com/mobile-first-mobile-only/)  
+[fa="book"][/fa][Mobile first - Insights from going mobile only](https://web.archive.org/web/20170206123208/http://blog.invisionapp.com/mobile-first-mobile-only/)  
 
 ## [fa="calendar-o"][/fa]Week 8 (Jun 27 - Jul 3)
 **How to understand and communicate people's needs and behaviors?**   
-[fa="pencil"][/fa][Project User Research Report](https://canvas.sfu.ca/courses/55288/assignments) due Jul 17th  
-[fa="file-o"][/fa][Team Member Evaluation](https://canvas.sfu.ca/courses/55288/files) for  assignment #4 due in class Jul 18th  
-[fa="folder"][/fa][Informed Consent Materials](https://canvas.sfu.ca/courses/55288/files)  
+[fa="pencil"][/fa][Project User Research Report](https://canvas.sfu.ca/courses/3703/assignments) due Jul 17th  
+[fa="file-o"][/fa][Team Member Evaluation](https://canvas.sfu.ca/courses/3703/files) for  assignment #4 due in class Jul 18th  
+[fa="folder"][/fa][Informed Consent Materials](https://canvas.sfu.ca/courses/3703/files)  
 [fa="desktop"][/fa][User Research](https://www.google.ca/slides/about/)   
-[fa="book"][/fa][A Five-Step Process For Conducting User Research](http://www.smashingmagazine.com/2013/09/5-step-process-conducting-user-research/)  
+[fa="book"][/fa][A Five-Step Process For Conducting User Research](https://www.smashingmagazine.com/2013/09/5-step-process-conducting-user-research/)  
 [fa="users"][/fa]In-class office hours (tentative)  
 
 ## [fa="calendar-o"][/fa]Week 9 (Jul 4 - 10)
@@ -65,9 +65,9 @@ TBD
 
 ## [fa="calendar-o"][/fa]Week 11 (Jul 18 - 24)
 **What are the essentials of effective visual communication?**   
-[fa="pencil"][/fa][Project Usability Tested Mockups](https://canvas.sfu.ca/courses/55288/assignments) due Jul 31st    
-[fa="file-o"][/fa][Team Member Evaluation](https://canvas.sfu.ca/courses/55288/files) for assignment #5 due in class Aug 1st  
-[fa="folder"][/fa][Informed Consent Materials](https://canvas.sfu.ca/courses/55288/files)  
+[fa="pencil"][/fa][Project Usability Tested Mockups](https://canvas.sfu.ca/courses/3703/assignments) due Jul 31st    
+[fa="file-o"][/fa][Team Member Evaluation](https://canvas.sfu.ca/courses/3703/files) for assignment #5 due in class Aug 1st  
+[fa="folder"][/fa][Informed Consent Materials](https://canvas.sfu.ca/courses/3703/files)  
 [fa="desktop"][/fa][Visual Design Essentials](https://www.google.ca/slides/about/)   
 [fa="book"][/fa][Accessibility for Visual Design](http://www.uxbooth.com/articles/accessibility-visual-design/)  
 

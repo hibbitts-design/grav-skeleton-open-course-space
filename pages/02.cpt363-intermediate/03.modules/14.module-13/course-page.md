@@ -10,4 +10,4 @@ header_image_alt_text: 'SFU Djavad Mowafaghian Courtyard'
 A guest speaker shares how they use UX methods in their day-to-day work – see the [blog post](/blog/guest-speaker-announced) for details.
 
 ## Summaries and Questions  
-[Aug 1st Class One-minute Summaries](https://canvas.sfu.ca/courses/55288/assignments)
+[Aug 1st Class One-minute Summaries](https://canvas.sfu.ca/courses/3703/assignments)

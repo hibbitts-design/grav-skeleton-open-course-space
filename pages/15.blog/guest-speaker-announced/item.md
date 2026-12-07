@@ -14,4 +14,4 @@ I am pleased to welcome a guest speaker in [Module 13](/cpt363-intermediate/modu
 ### Things To Do
 
 1. Think about what you would like to know about UX in practice.
-2. Post your questions in [Class Discussions](https://canvas.sfu.ca/courses/55288/discussion_topics) before the class.
+2. Post your questions in [Class Discussions](https://canvas.sfu.ca/courses/3703/discussion_topics) before the class.

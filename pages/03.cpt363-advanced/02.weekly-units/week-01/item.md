@@ -2,9 +2,9 @@
 title: 'Week 1 (May 9 - 15)'
 published: true
 date: '09-05-2018 00:00'
-header_image_alt_text: 'SFU Academic Quadrangle'
-header_image_credit: 'Julian Schüngel, Flickr.com'
-header_image_creditlink: 'https://www.flickr.com/photos/medevac71/10610701655/'
+header_image_alt_text: 'UX - User Experience'
+header_image_credit: 'James Royal-Lawson, Flickr.com'
+header_image_creditlink: 'https://www.flickr.com/photos/beantin/12650723674/'
 hide_from_post_list: false
 continue_link: true
 hide_git_sync_repo_link: true
@@ -26,7 +26,7 @@ hide_git_sync_repo_link: true
 [/objectives]
 
 ### Summaries and Questions  
-[May 9th Class One-minute Summaries](https://canvas.sfu.ca/courses/55288/assignments)
+[May 9th Class One-minute Summaries](https://canvas.sfu.ca/courses/3703/assignments)
 
 ### Presented Slides  
 [Placeholder Slides](https://docs.google.com/presentation/d/e/2PACX-1vSPiOUzmRG4EB6ng8KQgOwZEbVuN2u1d5tGVTiAyzlVuO_o4Zjyli3oAf_U_CqXml_6GMUBR9nUyEYb/pub?start=false&loop=false&delayms=3000)
@@ -38,7 +38,7 @@ hide_git_sync_repo_link: true
 [pdf title="Elements of User Experience by Jesse James Garrett"]https://qofr.files.wordpress.com/2016/11/q-of-r-presentation-11.pdf[/pdf]
 
 ### Handouts
-[Course Overview](https://canvas.sfu.ca/courses/55288/files)  
+[Course Overview](https://canvas.sfu.ca/courses/3703/files)  
 
 ### Quick Quiz
 [h5p title="Week 1 quick quiz"]https://h5p.org/h5p/embed/213956[/h5p]  
