@@ -69,7 +69,7 @@ TBD
 [fa="file-o"][/fa][Team Member Evaluation](https://canvas.sfu.ca/courses/3703/files) for assignment #5 due in class Aug 1st  
 [fa="folder"][/fa][Informed Consent Materials](https://canvas.sfu.ca/courses/3703/files)  
 [fa="desktop"][/fa][Visual Design Essentials](https://www.google.ca/slides/about/)   
-[fa="book"][/fa][Accessibility for Visual Design](http://www.uxbooth.com/articles/accessibility-visual-design/)  
+[fa="book"][/fa][Accessibility for Visual Design](https://web.archive.org/web/20250714061954/https://uxbooth.com/articles/accessibility-visual-design/)  
 
 ## [fa="calendar-o"][/fa]Week 12 (Jul 25 - 31)
 **Instructor Design Critique Meetings**  

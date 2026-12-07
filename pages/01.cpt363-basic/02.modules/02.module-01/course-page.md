@@ -27,4 +27,4 @@ header_image_creditlink: 'https://www.flickr.com/photos/beantin/12650723674/'
 [h5p]https://h5p.org/h5p/embed/213956[/h5p]  
 
 ### Recommended Reading  
-[linkpreviewcard url="https://usabilitygeek.com/guerrilla-usability-testing-how-to/"]
+[linkpreviewcard url="https://www.nngroup.com/articles/usability-101-introduction-to-usability/"]

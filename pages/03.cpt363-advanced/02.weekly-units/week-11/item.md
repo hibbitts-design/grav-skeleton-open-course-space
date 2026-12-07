@@ -31,4 +31,4 @@ header_image_alt_text: 'Dampening and inking the plate'
 [Informed Consent Materials](https://canvas.sfu.ca/courses/3703/files)  
 
 ### Required Reading  
-[embedly]http://www.uxbooth.com/articles/accessibility-visual-design/[/embedly]
+[Accessibility for Visual Design](https://web.archive.org/web/20250714061954/https://uxbooth.com/articles/accessibility-visual-design/) (archived copy)
