@@ -30,9 +30,5 @@ header_image_alt_text: 'Interview in coffee shop'
 [User Research Report](https://canvas.sfu.ca/courses/3703/assignments)  
 [Informed Consent Materials](https://canvas.sfu.ca/courses/3703/files)  
 
-### Supplemental Materials  
-[What People Are Really Doing Video](https://vimeo.com/7099570)  
-[iframe url="https://player.vimeo.com/video/7099570"/]
-
 ### Required Reading  
 [embedly]https://www.smashingmagazine.com/2013/09/5-step-process-conducting-user-research/[/embedly]
