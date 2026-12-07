@@ -1,3 +1,12 @@
+# v0.9.9
+## XX/XX/2026
+
+1. [](#improved)
+    * Week 1's banner is the same photo as in the Docsify Open Course Starter Kit, and Weeks 6 to 9 are visible in each example course, as in the kit
+    * The example courses use Your Name and your.name@example.edu, and the Welcome pages no longer mention Blackboard Collaborate
+    * Canvas links go to the same example Canvas course as the Docsify Open Course Starter Kit, and six links in the advanced course's LMS Schedule work again
+    * Week 7's Mobile first reading links to an archived copy, as the original page is gone, and three Week 7 and 8 links use https
+
 # v0.9.8
 ## 11/21/2026
 
