@@ -24,7 +24,7 @@ hide_git_sync_repo_link: true
 [fa="pencil"][/fa][Journey Map](https://canvas.sfu.ca/courses/3703/assignments/292821) assignment due Jun 12th  
 [fa="folder"][/fa][Informed Consent Materials](https://canvas.sfu.ca/courses/3703/files)  
 [fa="desktop"][/fa][Strategic UX Design](https://www.google.ca/slides/about/)   
-[fa="book"][/fa][What is a User Journey Map?](https://www.aytech.ca/blog/user-journey-map/)  
+[fa="book"][/fa][What is a User Journey Map?](https://web.archive.org/web/20240529135433/https://www.aytech.ca/blog/user-journey-map/)  
 
 ## [fa="calendar-o"][/fa]Module 4 (May 30 - Jun 5)
 **[How to explore and communicate possible design solutions?](https://canvas.sfu.ca/courses/3703/modules/items/66067)**  

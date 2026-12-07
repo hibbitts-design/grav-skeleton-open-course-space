@@ -37,4 +37,4 @@ header_image_alt_text: 'Bullseye'
 [h5p]https://h5p.org/h5p/embed/213958[/h5p]
 
 ### Required Reading  
-[embedly]https://www.aytech.ca/blog/user-journey-map/[/embedly]
+[What is a User Journey Map?](https://web.archive.org/web/20240529135433/https://www.aytech.ca/blog/user-journey-map/) (archived copy)
