@@ -1,5 +1,5 @@
-# v0.9.9
-## XX/XX/2026
+# v1.0.0
+## 12/07/2026
 
 1. [](#improved)
     * Week 1's banner is the same photo as in the Docsify Open Course Starter Kit, and Weeks 6 to 9 are visible in each example course, as in the kit
