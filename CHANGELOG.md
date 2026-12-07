@@ -6,6 +6,8 @@
     * The example courses use Your Name and your.name@example.edu, and the Welcome pages no longer mention Blackboard Collaborate
     * Canvas links go to the same example Canvas course as the Docsify Open Course Starter Kit, and six links in the advanced course's LMS Schedule work again
     * Week 7's Mobile first reading links to an archived copy, as the original page is gone, and three Week 7 and 8 links use https
+    * Week 1's Recommended Reading is Usability 101, as in its Schedule, in place of Week 5's reading
+    * Week 10 and 11 readings that are gone link to archived copies, and Week 7's One-minute Summaries link goes to the course's Assignments page
 
 # v0.9.8
 ## 11/21/2026
