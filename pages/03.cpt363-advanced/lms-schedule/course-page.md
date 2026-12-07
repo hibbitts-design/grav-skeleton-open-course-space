@@ -36,7 +36,7 @@ hide_git_sync_repo_link: true
 ## [fa="calendar-o"][/fa]Module 5 (Jun 6 - 12)
 **[How to plan, conduct, and summarize usability tests?](https://canvas.sfu.ca/courses/3703/modules/items/66068)**   
 [fa="desktop"][/fa][Usability Testing](https://www.google.ca/slides/about/)   
-[fa="book"][/fa][A Guide to the Art of Guerrilla UX Testing](https://usabilitygeek.com/guerrilla-usability-testing-how-to/)  
+[fa="book"][/fa][Guerrilla Usability Testing](https://usabilitygeek.com/guerrilla-usability-testing-how-to/)  
 [fa="users"][/fa]In-class office hours (tentative)  
 
 ## [fa="calendar-o"][/fa]Module 6 (Jun 13 - 19)
